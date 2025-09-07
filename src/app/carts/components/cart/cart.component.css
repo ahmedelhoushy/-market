@@ -1,0 +1,47 @@
+
+.cartBox{
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 0 20px;
+  margin: 70px 0;
+}
+.table .quantity{
+display: flex;
+justify-content: space-between;
+}
+.table input{
+  margin: 0 20px;
+}
+.table tbody{
+  border-top: 1px solid #98EDED;
+  border-bottom: 1px solid #98EDED;
+}
+.table tbody tr td{
+  border-bottom: 0;
+  text-align: center;
+  vertical-align: middle;
+}
+.table tbody tr td img{
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+.table input{
+  text-align: center;
+}
+.headCart{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.headCart span{
+  font-size: 16px;
+ cursor: pointer;
+ transition: all 0.3s ease-in-out;
+}
+.headCart span:hover{
+  background-color:#F1B4B4;
+  color: #fff !important ;
+  box-shadow:  0px 5px  10px rgba(54, 50, 50, 0.3);
+
+}
